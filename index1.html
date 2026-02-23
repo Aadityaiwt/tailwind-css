@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src=" https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class=" bg-slate-50">
+    <!-- Nav Section -->
+    <header
+        class="bg-white/60 backdrop-blur-sm sticky top-0 z-50 shadow px-4 md:px-12 py-4 flex justify-between items-center">
+
+        <div class="text-2xl font-bold ">
+            <span
+                class="h-12 w-12 rounded text-white bg-gradient-to-b from-blue-500 to-green-500 px-2 py-1 text-lg">N</span>
+            avBar
+        </div>
+        <nav class="items-center justify-between gap-4 text-sm hidden md:flex">
+            <a class="font-bold" href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="hidden md:block">
+            <button
+                class="text-white bg-indigo-500 rounded px-3 py-1 hover:scale-110 duration-500 hover:bg-indigo-700">Get
+                Start</button>
+        </div>
+        <div class=" md:hidden">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero section -->
+    <section class="md:px-12 md:flex justify-between items-center ">
+        <div class="mt-20 w-[60%]">
+            <h1 class="text-5xl font-bold">Lorem ipsum dolor <span class="text-blue-600">sit amet</span> consectetur
+            </h1>
+            <p class="my-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo labore minima nulla
+                temporibus
+                consequatur magnam deleniti sed delectus mollitia quis, culpa totam, provident consequuntur, dicta</p>
+            <div class="flex items-center gap-4">
+                <button
+                    class="px-3 py-1 rounded bg-blue-600 text-white hover:text-blue-600 hover:bg-white/50 hover:border border-blue-600 duration-500">Get
+                    Start</button>
+                <button class="px-3 py-1 rounded hover:bg-blue-600 hover:text-white border bg-white duration-500">Get
+                    Start</button>
+            </div>
+        </div>
+        <div class="w-[40%]">
+            <div class="relative">
+                <div class="absolute top-20 right-48">
+                    <i class="fa-solid fa-face-smile animate-bounce text-5xl text-orange-500"></i>
+
+                </div>
+                <img src="laptop.png" alt="">
+            </div>
+        </div>
+
+
+    </section>
+
+    <h1 class="text-5xl font-bold text-center mt-40">Pricing</h1>
+    <p class="text-center mt-2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo quae quidem, accusantium
+    </p>
+    <section class="py-12 px-12 gap-4 grid grid-cols-3 text-center">
+        <!-- Free -->
+        <div class="bg-white  p-6 rounded-lg shadow">
+            <div class="text-sm ">Free</div>
+            <div class="mt-4 text-5xl font-bold">?0 <span class="text-sm font-medium">/mo</span></div>
+            <ul class="mt-4 text-sm space-y-2">
+                <li>Basic utilities</li>
+                <li>Community support</li>
+                <li>1 project</li>
+            </ul>
+            <button
+                class="mt-6 w-full bg-white border border-gray-200 hover:text-white rounded-md py-2 hover:bg-blue-600 transition">Get
+                Free</button>
+        </div>
+
+        <!-- Pro -->
+        <div class="bg-gradient-to-b from-blue-400 to-indigo-600 text-white p-6 rounded-lg shadow-lg">
+            <div class="text-sm opacity-90">Pro</div>
+            <div class="mt-4 text-5xl font-bold">?499 <span class="text-sm font-medium opacity-90">/mo</span></div>
+            <ul class="mt-4 text-sm space-y-2 opacity-90">
+                <li>Everything in Free</li>
+                <li>Custom themes</li>
+                <li>Unlimited projects</li>
+            </ul>
+            <button
+                class="mt-6 w-full bg-white text-blue-600 rounded-md py-2 font-semibold hover:opacity-95 transition">Start
+                Pro</button>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="bg-white p-6 rounded-lg shadow">
+            <div class="text-sm">Enterprise</div>
+            <div class="mt-4 text-5xl font-bold">Contact</div>
+            <ul class="mt-4 text-sm text-gray-600 space-y-2">
+                <li>Priority support</li>
+                <li>Custom integrations</li>
+                <li>Team licenses</li>
+            </ul>
+            <button
+                class="mt-6 w-full border border-gray-200 hover:text-white rounded-md py-2 hover:bg-blue-600 transition">Contact
+                Sales</button>
+        </div>
+
+
+
+    </section>
+
+
+
+
+</body>
+
+</html>
